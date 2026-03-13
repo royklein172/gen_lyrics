@@ -1,7 +1,6 @@
 # 🎤 Lyrics Generator – TinyLlama + LoRA
 
-Fine-tune TinyLlama on your favorite lyrics and generate new rap verses in the style of Eminem. Built for a university Generative AI course.
-
+Fine-tune TinyLlama on your favorite lyrics and generate new rap verses in the style of Eminem. 
 ---
 
 ## What does it do?
