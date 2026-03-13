@@ -1,0 +1,8 @@
+# For Colab / NVIDIA GPU (includes unsloth + xformers)
+unsloth
+torch
+trl
+peft
+accelerate
+bitsandbytes
+datasets

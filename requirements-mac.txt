@@ -1,0 +1,9 @@
+# For macOS (Apple Silicon) - Unsloth/xformers not supported, use standard HuggingFace
+torch
+transformers
+trl
+peft
+accelerate
+bitsandbytes
+datasets
+matplotlib
