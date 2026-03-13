@@ -4,13 +4,13 @@ Fine-tune TinyLlama on your favorite lyrics and generate new rap verses in the s
 
 ---
 
-## ✨ What does it do?
+## What does it do?
 
 Train a small language model on rap lyrics using **LoRA** (Low-Rank Adaptation), then prompt it to generate fresh verses. Give it a topic like "last time" or "my life" and get 3 unique snippets back.
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install dependencies
 
@@ -70,7 +70,7 @@ Creates `training_loss.png` for your presentation.
 
 ---
 
-## 🔧 Tech Stack
+## Tech Stack
 
 - **Model:** TinyLlama-1.1B-Chat
 - **Method:** LoRA fine-tuning (r=16, alpha=16)
@@ -80,7 +80,7 @@ Creates `training_loss.png` for your presentation.
 
 ---
 
-## 📝 Notes
+## Notes
 
 - **Model not included:** Run `python train_lyrics.py` first to create `lora_model/` before generating.
 - On Mac, training uses MPS. For faster training, use [Google Colab](https://colab.research.google.com) with GPU and `requirements.txt`.
